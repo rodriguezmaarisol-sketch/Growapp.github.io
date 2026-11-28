@@ -80,7 +80,7 @@
   }
 
   /* Panel de accesibilidad: letra, tamaño e interlineado (se recuerdan) */
-  var fonts = { brand: '"Nunito",ui-rounded,system-ui,sans-serif', atk: '"Atkinson Hyperlegible",system-ui,sans-serif', od: '"OpenDyslexic","Nunito",sans-serif' };
+  var fonts = { brand: '"Nunito",ui-rounded,system-ui,sans-serif', atk: '"Atkinson Hyperlegible",system-ui,sans-serif', od: '"Lexend","Nunito",sans-serif' };
   function setFont(v) { document.documentElement.style.setProperty('--page-font', fonts[v] || fonts.brand); }
   function setSize(v) { var h = document.documentElement; h.classList.remove('fs-md', 'fs-lg'); if (v === 'md' || v === 'lg') h.classList.add('fs-' + v); }
   function setLeading(v) { document.documentElement.style.setProperty('--page-leading', v); var o = $('#lh-out'); if (o) o.textContent = String(v).replace('.', lang === 'es' ? ',' : '.'); }

@@ -1,6 +1,4 @@
 /* We Grow App · estilos compartidos. Tokens del Brand Book v1.0 (sección 09). */
-@font-face{font-family:"OpenDyslexic";src:url("fonts/OpenDyslexic-Regular.woff") format("woff");font-weight:400;font-display:swap}
-@font-face{font-family:"OpenDyslexic";src:url("fonts/OpenDyslexic-Bold.woff") format("woff");font-weight:700;font-display:swap}
 :root{
   color-scheme:light;
   --wga-orange:#F27405; --wga-orange-strong:#D95F00; --wga-action:#B04C00; --wga-action-hover:#9A4300; --wga-orange-light:#FFB142;
@@ -11,7 +9,7 @@
   --wga-shadow-sm:0 2px 8px rgba(44,62,80,.08); --wga-shadow-lg:0 12px 32px rgba(44,62,80,.14);
   --wga-radius-sm:8px; --wga-radius-md:12px; --wga-radius-lg:16px; --wga-radius-xl:24px;
   --wga-font-brand:"Nunito",ui-rounded,system-ui,sans-serif;
-  --wga-font-reading:"OpenDyslexic","Nunito",sans-serif;
+  --wga-font-reading:"Lexend","Nunito",sans-serif;
   --page-font:var(--wga-font-brand); --page-leading:1.6;
   --ease:cubic-bezier(.2,.7,.2,1);
 }
