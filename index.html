@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@400;600&display=swap">
-  <link rel="stylesheet" href="assets/wga.css?v=20261128">
+  <link rel="stylesheet" href="assets/wga.css?v=20261128b">
 </head>
 <body>
 <a class="skip" href="#contenido" data-i18n="skip">Saltar al contenido</a>
@@ -101,6 +101,7 @@
       </div>
       <div class="reader-body">
         <span class="mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/></svg><span id="mode-label"></span></span>
+        <p class="font-note" id="font-note" hidden><span class="aa" aria-hidden="true">Aa</span><span id="font-note-txt"></span></p>
         <div class="txt" id="reader-txt" aria-live="polite"></div>
       </div>
       <p class="reader-hint" id="reader-hint"></p>
@@ -263,7 +264,7 @@
   </div>
 </footer>
 
-<script src="assets/wga.js?v=20261128"></script>
+<script src="assets/wga.js?v=20261128b"></script>
 <script>
 (function () {
   var W = window.WGA, $ = W.$, $$ = W.$$, svg = W.svg, I = W.I;
@@ -312,8 +313,8 @@
     ]
   };
   var R = {
-    es: { std: 'Texto estándar', wg: 'Texto en Modo We Grow App', hintStd: 'Activá el modo accesible: espaciado, tamaño y voz.', hintWg: 'Pasá el cursor o tocá una palabra subrayada para ver su pictograma.' },
-    en: { std: 'Standard text', wg: 'Text in We Grow App Mode', hintStd: 'Turn on accessible mode: spacing, size and voice.', hintWg: 'Hover or tap an underlined word to see its pictogram.' }
+    es: { std: 'Texto estándar', wg: 'Texto en Modo We Grow App', hintStd: 'Activá el modo accesible: espaciado, tamaño y voz.', hintWg: 'Pasá el cursor o tocá una palabra subrayada para ver su pictograma.', font: '<b>Letra Lexend.</b> Fue creada a partir de investigaciones sobre fluidez lectora: letras más anchas y con más espacio entre sí, para leer con menos esfuerzo visual.' },
+    en: { std: 'Standard text', wg: 'Text in We Grow App Mode', hintStd: 'Turn on accessible mode: spacing, size and voice.', hintWg: 'Hover or tap an underlined word to see its pictogram.', font: '<b>Lexend font.</b> It was created based on research on reading fluency: wider letters with more space between them, so reading takes less visual effort.' }
   };
   var reader = $('#reader'), txt = $('#reader-txt'), tgl = $('#tgl'), wgOn = false;
   var touch = window.matchMedia('(hover: none)').matches;
@@ -341,6 +342,7 @@
     tgl.setAttribute('aria-checked', String(wgOn));
     $('#lbl-std').classList.toggle('on', !wgOn); $('#lbl-wg').classList.toggle('on', wgOn);
     $('#mode-label').textContent = wgOn ? r.wg : r.std;
+    $('#font-note').hidden = !wgOn; $('#font-note-txt').innerHTML = r.font;
     $('#reader-hint').textContent = wgOn ? r.hintWg : r.hintStd;
   }
   tgl.addEventListener('click', function () { wgOn = !wgOn; renderReader(); });
