@@ -488,3 +488,8 @@ fieldset.field{border:0;padding:0;margin:0;min-width:0}
   .cmap-q{text-align:left}
   .cmap-leaves{flex-direction:row;flex-wrap:wrap;align-items:flex-start}
 }
+
+/* Nota sobre la letra Lexend en la demo */
+.font-note{display:flex;gap:.6rem;align-items:flex-start;font-size:.8rem;line-height:1.45;color:var(--wga-text-secondary);margin:-.35rem 0 1rem;max-width:52ch}
+.font-note b{color:var(--wga-navy)}
+.font-note .aa{flex:none;font-family:var(--wga-font-reading);font-weight:600;font-size:.8rem;color:var(--wga-action);background:var(--wga-surface);border:1px solid var(--wga-border-warm);border-radius:6px;padding:.05rem .35rem}
