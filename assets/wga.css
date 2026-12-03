@@ -62,6 +62,7 @@ button{font-family:inherit}
 .lang{display:inline-flex;border:1.5px solid var(--wga-border);border-radius:var(--wga-radius-md);overflow:hidden;background:var(--wga-surface)}
 .lang button{min-height:40px;min-width:40px;border:0;background:none;font-weight:800;font-size:.85rem;color:var(--wga-text-secondary);cursor:pointer;padding:0 .55rem}
 .lang button[aria-pressed="true"]{background:var(--wga-navy);color:var(--wga-cream)}
+.nav-links a,.nav .btn{white-space:nowrap}
 .nav .btn{padding:.55rem 1rem;font-size:.92rem}
 .icon-btn{display:inline-flex;align-items:center;gap:.4rem;min-height:44px;min-width:44px;justify-content:center;border:1.5px solid var(--wga-border);background:var(--wga-surface);color:var(--wga-navy);border-radius:var(--wga-radius-md);padding:0 .75rem;font-weight:800;font-size:.88rem;cursor:pointer}
 .icon-btn[aria-expanded="true"]{border-color:var(--wga-navy)}
@@ -79,7 +80,7 @@ button{font-family:inherit}
 .mobile-menu a{display:block;padding:.75rem .5rem;font-weight:800;text-decoration:none;border-radius:var(--wga-radius-sm)}
 .mobile-menu a:hover{background:var(--wga-highlight)}
 .mobile-menu .btn{margin-top:.5rem;color:#fff}
-@media (max-width:1080px){.nav-links{display:none}.nav-tools{margin-left:auto}.menu-btn{display:inline-flex}}
+@media (max-width:1199px){.nav-links{display:none}.nav-tools{margin-left:auto}.menu-btn{display:inline-flex}}
 @media (max-width:620px){.nav-tools .btn-primary,.icon-btn .lbl{display:none}.nav .logo img{height:38px}}
 
 /* Héroe */
@@ -326,6 +327,21 @@ button{font-family:inherit}
 .who span{font-size:.88rem;font-weight:700;background:var(--wga-surface);border-radius:var(--wga-radius-sm);padding:.35rem .75rem}
 .join-card .btn{justify-self:end}
 @media (max-width:760px){.join-card{grid-template-columns:1fr;padding:2rem}.join-card .btn{justify-self:start}}
+
+/* Descargar la app */
+.dl{background:var(--wga-surface)}
+.dl-cta{margin-top:.75rem}
+.btn-lg{min-height:56px;font-size:1.1rem;padding:.9rem 1.75rem}
+.btn-lg svg{width:22px;height:22px}
+.dl-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin-top:2.5rem}
+.dl-grid>*{min-width:0}
+.dl-card{background:var(--wga-cream);border:1.5px solid var(--wga-border);border-radius:var(--wga-radius-lg);padding:1.75rem;display:flex;flex-direction:column;gap:.9rem}
+.dl-ic{width:48px;height:48px;border-radius:var(--wga-radius-md);display:grid;place-items:center;background:var(--wga-highlight);color:var(--wga-action)}
+.dl-ic svg{width:28px;height:28px}
+.dl-card h3{font-size:1.25rem;font-weight:900}
+.dl-card ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.6rem;font-size:1.02rem}
+.dl-pc{margin-top:1.5rem;font-size:.95rem;color:var(--wga-text-secondary)}
+@media (max-width:640px){.dl-grid{grid-template-columns:1fr}}
 .site-footer{background:var(--wga-navy);color:var(--on-navy-muted);padding-block:3.5rem 2rem;font-size:.95rem}
 .foot{display:grid;grid-template-columns:1.3fr repeat(4,1fr);gap:2rem}
 .foot>*{min-width:0}

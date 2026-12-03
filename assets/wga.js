@@ -117,7 +117,7 @@
     $$('a', menu).forEach(function (a) { a.addEventListener('click', function () { set(false); }); });
     document.addEventListener('click', function (e) { if (!menu.hidden && !menu.contains(e.target)) set(false); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !menu.hidden) { set(false); btn.focus(); } });
-    window.addEventListener('resize', function () { if (window.innerWidth > 1080) set(false); });
+    window.addEventListener('resize', function () { if (window.innerWidth > 1199) set(false); });
   }
 
   /* Números que crecen al aparecer en pantalla */
@@ -179,7 +179,7 @@
   /* Textos en inglés compartidos por todas las páginas (menú, accesibilidad, footer) */
   var common = {
     skip: 'Skip to content', logo_home: 'We Grow App, home', menu_label: 'Open menu',
-    nav_home: 'Home', nav_about: 'About us', nav_tools: 'Tools', nav_luma: 'Luma', nav_schools: 'Schools', nav_faq: 'FAQ', nav_start: 'Get started', nav_login: 'Sign in',
+    nav_home: 'Home', nav_about: 'About us', nav_tools: 'Tools', nav_luma: 'Luma', nav_schools: 'Schools', nav_faq: 'FAQ', nav_download: 'Get the app', nav_start: 'Get started', nav_login: 'Sign in',
     a11y_btn: 'Accessibility', a11y_title: 'Read your way', a11y_font: 'Font', a11y_size: 'Size', a11y_sm: 'Small', a11y_md: 'Medium', a11y_lg: 'Large', a11y_leading: 'Line spacing', a11y_panel: 'Accessibility options',
     foot_tag: 'Your zip code doesn’t define your future.', foot_follow: 'Follow us', foot_nav: 'Navigation', foot_res: 'Resources', foot_legal: 'Legal',
     foot_demo: 'Demo', foot_why: 'Why we exist', foot_faq: 'FAQ', foot_schools: 'For schools', foot_join: 'Add my school', foot_contact: 'Contact', foot_privacy: 'Privacy policy', foot_about: 'About us',
